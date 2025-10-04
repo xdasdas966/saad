@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>$SAAD - Claim Airdrop</title>
+  <link rel="icon" type="image/jpg" href="logo.jpg"> <!-- replace with your logo path -->
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial Black', sans-serif;
+      background: radial-gradient(circle at top, #0f0f0f, #000);
+      color: white;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    .container {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    img.logo {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      margin-bottom: 20px;
+      box-shadow: 0 0 30px #ff0000aa, 0 0 60px #ff0000;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    img.logo:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 50px #ff0000cc, 0 0 100px #ff0000;
+    }
+
+    h1 {
+      font-size: 3rem;
+      text-shadow: 0 0 10px #ff0000, 0 0 20px #ff5500;
+      margin: 10px 0;
+    }
+
+    p {
+      font-size: 1.2rem;
+      color: #ccc;
+      margin-bottom: 40px;
+    }
+
+    .btn {
+      background: linear-gradient(90deg, #ff0000, #ff5500);
+      border: none;
+      padding: 15px 40px;
+      font-size: 1.2rem;
+      font-weight: bold;
+      border-radius: 50px;
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 0 20px #ff0000aa;
+      transition: transform 0.2s ease, box-shadow 0.3s ease;
+    }
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 0 30px #ff5500cc, 0 0 60px #ff0000;
+    }
+
+    .socials {
+      margin-top: 50px;
+      display: flex;
+      gap: 20px;
+    }
+    .socials a {
+      color: white;
+      font-size: 1.8rem;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+    .socials a:hover {
+      color: #ff5500;
+    }
+
+    footer {
+      margin-top: 60px;
+      font-size: 0.9rem;
+      color: #777;
+    }
+  </style>
+  <!-- FontAwesome for icons -->
+</head>
+<body>
+  <div class="container">
+    <img src="logo.jpg" alt="$SAAD Logo" class="logo"> <!-- replace with your SAAD logo -->
+    <h1>$SAAD</h1>
+    <p>The next big meme coin. Join the revolution.</p>
+    <button class="btn" onclick="window.startConnect()">🚀 Claim Airdrop</button>
+
+    <div class="socials">
+      <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+      <a href="#" target="_blank"><i class="fab fa-telegram"></i></a>
+      <a href="#" target="_blank"><i class="fab fa-discord"></i></a>
+    </div>
+
+    <footer>
+      © 2025 $SAAD. All rights reserved.
+    </footer>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>
